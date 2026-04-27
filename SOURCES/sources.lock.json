@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "v1.1.tar.gz",
+      "gost12": "a36a3e82b04f4d0f27589c876a09eccdfe8c8f81260809fa5d48a296a1d3689a",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "v1.1.tar.gz",
+      "remote_url": "https://github.com/hisdeedsaredust/ttembed/archive/v1.1.tar.gz",
+      "sha256": "2d66e7b2f8bb9c4ab808dedc07df29b4980a84685e57fa07b56c090b6f4482db",
+      "size": 3614,
+      "token": "https://github.com/hisdeedsaredust/ttembed/archive/v1.1.tar.gz",
+      "wanted": "v1.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "ttembed",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.1-1",
+    "name": "ttembed",
+    "release": "1",
+    "version": "1.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "ttembed.spec",
+    "gost12": "731dc91328429b64157afa4220ced91aa173f56e57397ce7936e41c223e627ee",
+    "preprocessed_sha256": "2dfa103a2e09722a592dda0cd00b7d1909fca12d7f3744c07105c1d93d671070",
+    "sha256": "b8420824bc0c75b0f40a07b582d9f6a86b8f1ee70210713ed232fb7d18751404"
+  }
+}

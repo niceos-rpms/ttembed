@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:hisdeedsaredust:ttembed:*:*:*:*:*:*:*:*",
+      "reason": "github hisdeedsaredust/ttembed"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:ttembed:ttembed:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/ttembed@1.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "e62ae7f7a3d3a2c5a00e2edcf9bc825557b8cbbec4e49ae100f149b0b1c43c04",
+  "metadata_format": 2,
+  "package_dir": "ttembed",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/ttembed.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "v1.1.tar.gz",
+        "gost12": "a36a3e82b04f4d0f27589c876a09eccdfe8c8f81260809fa5d48a296a1d3689a",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "v1.1.tar.gz",
+        "remote_url": "https://github.com/hisdeedsaredust/ttembed/archive/v1.1.tar.gz",
+        "sha256": "2d66e7b2f8bb9c4ab808dedc07df29b4980a84685e57fa07b56c090b6f4482db",
+        "size": 3614,
+        "token": "https://github.com/hisdeedsaredust/ttembed/archive/v1.1.tar.gz",
+        "wanted": "v1.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.1-1",
+    "gost12": "731dc91328429b64157afa4220ced91aa173f56e57397ce7936e41c223e627ee",
+    "license": "Unlicense",
+    "name_tag": "ttembed",
+    "preprocessed_sha256": "2dfa103a2e09722a592dda0cd00b7d1909fca12d7f3744c07105c1d93d671070",
+    "release": "1",
+    "sha256": "b8420824bc0c75b0f40a07b582d9f6a86b8f1ee70210713ed232fb7d18751404",
+    "summary": "Remove embedding limitations from TrueType fonts",
+    "url": "https://github.com/hisdeedsaredust/ttembed",
+    "version": "1.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "hisdeedsaredust/ttembed"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

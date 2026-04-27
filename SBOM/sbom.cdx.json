@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/hisdeedsaredust/ttembed"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Unlicense"
+          }
+        }
+      ],
+      "name": "ttembed",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "ttembed"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b8420824bc0c75b0f40a07b582d9f6a86b8f1ee70210713ed232fb7d18751404"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e62ae7f7a3d3a2c5a00e2edcf9bc825557b8cbbec4e49ae100f149b0b1c43c04"
+        }
+      ],
+      "purl": "pkg:rpm/ttembed@1.1-1",
+      "type": "library",
+      "version": "1.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2d66e7b2f8bb9c4ab808dedc07df29b4980a84685e57fa07b56c090b6f4482db"
+        }
+      ],
+      "name": "v1.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/hisdeedsaredust/ttembed/archive/v1.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "v1.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/hisdeedsaredust/ttembed"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Unlicense"
+          }
+        }
+      ],
+      "name": "ttembed",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "ttembed"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b8420824bc0c75b0f40a07b582d9f6a86b8f1ee70210713ed232fb7d18751404"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e62ae7f7a3d3a2c5a00e2edcf9bc825557b8cbbec4e49ae100f149b0b1c43c04"
+        }
+      ],
+      "purl": "pkg:rpm/ttembed@1.1-1",
+      "type": "library",
+      "version": "1.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
